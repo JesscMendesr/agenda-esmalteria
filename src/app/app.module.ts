@@ -10,9 +10,10 @@ import { MatProgressBarModule } from '@angular/material/progress-bar';
 import { MatCardModule } from '@angular/material/card';
 import { MatChipsModule } from '@angular/material/chips';
 import {MatGridListModule} from '@angular/material/grid-list';
+import { StatusPipe } from './pipes/status.pipe';
 
 @NgModule({
-  declarations: [AppComponent, ScheduleCardsComponent],
+  declarations: [AppComponent, ScheduleCardsComponent, StatusPipe],
   imports: [
     BrowserModule,
     HttpClientModule,
